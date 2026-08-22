@@ -17,7 +17,7 @@ Prices, costs, profits, and NPV use a numeraire. The model still has no cash,
 credit, ownership, monetary closure, substitution, randomness, agents, or
 player mechanics.
 
-The [authoritative V0 specification and dated WP4 decision](../bottleneck_economy_simulator_assessment.md)
+The [authoritative V0 specification and dated WP4 decision](./bottleneck_economy_simulator_assessment.md)
 govern interpretation of this repository.
 
 ## Final V0 result
