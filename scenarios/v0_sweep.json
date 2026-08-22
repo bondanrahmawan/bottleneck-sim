@@ -1,0 +1,26 @@
+{
+  "schema_version": "v0-sweep",
+  "matrix": {
+    "alpha": [
+      0.02,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "beta": [
+      0,
+      0.5,
+      0.8
+    ],
+    "demand_elasticity": {
+      "low": 0.25,
+      "baseline": 0.5,
+      "high": 1
+    },
+    "trend_weight": [
+      0,
+      0.5,
+      1
+    ]
+  }
+}
