@@ -37,6 +37,28 @@ refinement preserved numerical behavior and bottleneck ordering, but E5 only
 preserved zero cycles versus zero cycles. It therefore reproduced the failed
 economic result rather than rescuing the hypothesis.
 
+## Quick start on Windows
+
+Double-click [`launch.cmd`](./launch.cmd) for a guided menu. The launcher needs
+Python 3.12 or newer but does not require package installation when started from
+this checkout. It lists the bundled scenarios, constructs the CLI commands, and
+writes reports to unique directories under `outputs/launcher/`.
+
+The guided actions are Validate, Run, E5 comparison, the complete 108-case
+sweep, and factor-2 refinement. E5 and Sweep still report the expected preserved
+exit code 3 result; the launcher explains that this is completed evidence, not a
+launcher crash.
+
+After package installation, the same menu is available from a terminal:
+
+```powershell
+bottleneck-sim-launcher
+```
+
+This launcher changes only access to the existing V0 commands. It does not
+change the model, scenarios, parameters, acceptance criteria, or WP4 **Stop**
+decision.
+
 ## Requirements and reproducibility
 
 Python 3.12 or newer is required. Runtime code uses only the standard library;
